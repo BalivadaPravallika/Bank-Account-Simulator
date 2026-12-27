@@ -1,0 +1,13 @@
+# What javac makes: anyone can build it again from the .java files
+out/
+*.class
+
+# Files the check program makes while it runs
+check-temp-*
+
+# Editor and system files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
